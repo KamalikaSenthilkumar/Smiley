@@ -1,5 +1,5 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date: 01/12/2026
+## Date: 02/12/2026
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
@@ -82,10 +82,10 @@ smiley.html
 
 ## OUTPUT
 web:
-![alt text](image.png)
+![alt text](<Screenshot (73).png>)
 
 server:
-![alt text](image-2.png)
+![alt text](<Screenshot (74).png>)
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
